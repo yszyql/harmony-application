@@ -1,0 +1,13 @@
+{
+  "src": [
+    "pages/Index",
+    "pages/HeadPic",
+    "pages/Loading",
+    "pages/MjId",
+    "pages/PageTab",
+    "pages/PlayWalPaper",
+    "pages/QrCode",
+    "pages/SwiperPlayVideo",
+    "pages/WallDetails"
+  ]
+}
